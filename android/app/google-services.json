@@ -1,0 +1,198 @@
+{
+  "project_info": {
+    "project_number": "747934606068",
+    "project_id": "wedding-4660f",
+    "storage_bucket": "wedding-4660f.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:747934606068:android:5262df95bab8b8590af4a1",
+        "android_client_info": {
+          "package_name": "com.example.google_signin_demo"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "747934606068-bfh8mindljqsuvcqi0n52eb8hdsful3c.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyC6TPAs39iu16cyRfCxNvbl-zcGey-lgq4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "747934606068-5490u1kcaiepmktdp0qpjkprk3k93jac.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "747934606068-ci1kjkesf1lqprue6k2db18prpgik96s.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.example.weddingsed"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:747934606068:android:0b940ce56836da0c0af4a1",
+        "android_client_info": {
+          "package_name": "com.example.login_google"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "747934606068-bfh8mindljqsuvcqi0n52eb8hdsful3c.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyC6TPAs39iu16cyRfCxNvbl-zcGey-lgq4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "747934606068-5490u1kcaiepmktdp0qpjkprk3k93jac.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "747934606068-ci1kjkesf1lqprue6k2db18prpgik96s.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.example.weddingsed"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:747934606068:android:15057540397f11120af4a1",
+        "android_client_info": {
+          "package_name": "com.example.wed_snap"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "747934606068-bfh8mindljqsuvcqi0n52eb8hdsful3c.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyC6TPAs39iu16cyRfCxNvbl-zcGey-lgq4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "747934606068-5490u1kcaiepmktdp0qpjkprk3k93jac.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "747934606068-ci1kjkesf1lqprue6k2db18prpgik96s.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.example.weddingsed"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:747934606068:android:aa165610309f96ef0af4a1",
+        "android_client_info": {
+          "package_name": "com.example.weddingfotos"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "747934606068-d5isf2iv4t1sf01ulmhh6mcio0jltnq8.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.weddingfotos",
+            "certificate_hash": "f6247a247ee8d20771f9873c492022f2d1703af6"
+          }
+        },
+        {
+          "client_id": "747934606068-bfh8mindljqsuvcqi0n52eb8hdsful3c.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyC6TPAs39iu16cyRfCxNvbl-zcGey-lgq4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "747934606068-5490u1kcaiepmktdp0qpjkprk3k93jac.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "747934606068-ci1kjkesf1lqprue6k2db18prpgik96s.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.example.weddingsed"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:747934606068:android:bf31f32654dab7310af4a1",
+        "android_client_info": {
+          "package_name": "com.example.weddingsed"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "747934606068-bfh8mindljqsuvcqi0n52eb8hdsful3c.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyC6TPAs39iu16cyRfCxNvbl-zcGey-lgq4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "747934606068-5490u1kcaiepmktdp0qpjkprk3k93jac.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "747934606068-ci1kjkesf1lqprue6k2db18prpgik96s.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.example.weddingsed"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

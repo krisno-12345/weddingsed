@@ -1,0 +1,55 @@
+{
+  "flutter": {
+    "platforms": {
+      "android": {
+        "default": {
+          "projectId": "wedding-4660f",
+          "appId": "1:747934606068:android:bf31f32654dab7310af4a1",
+          "fileOutput": "android/app/google-services.json"
+        }
+      },
+      "ios": {
+        "default": {
+          "projectId": "wedding-4660f",
+          "appId": "1:747934606068:ios:00344adbc763a58f0af4a1",
+          "uploadDebugSymbols": false,
+          "fileOutput": "ios/Runner/GoogleService-Info.plist"
+        }
+      },
+      "macos": {
+        "default": {
+          "projectId": "wedding-4660f",
+          "appId": "1:747934606068:ios:00344adbc763a58f0af4a1",
+          "uploadDebugSymbols": false,
+          "fileOutput": "macos/Runner/GoogleService-Info.plist"
+        }
+      },
+      "dart": {
+        "lib/firebase_options.dart": {
+          "projectId": "wedding-4660f",
+          "configurations": {
+            "android": "1:747934606068:android:bf31f32654dab7310af4a1",
+            "ios": "1:747934606068:ios:00344adbc763a58f0af4a1",
+            "macos": "1:747934606068:ios:00344adbc763a58f0af4a1",
+            "web": "1:747934606068:web:587e7a4cc49f85130af4a1",
+            "windows": "1:747934606068:web:dfbb8ca38f17bd300af4a1"
+          }
+        }
+      }
+    }
+  },
+  "hosting": {
+    "public": "public",
+    "ignore": [
+      "firebase.json",
+      "**/.*",
+      "**/node_modules/**"
+    ],
+    "rewrites": [
+      {
+        "source": "**",
+        "destination": "/index.html"
+      }
+    ]
+  }
+}

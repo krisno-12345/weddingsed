@@ -1,0 +1,8 @@
+{
+  "projects": {
+    "rm -rf .firebase/": "wedding-4660f",
+    "default": "wedding-4660f"
+  },
+  "targets": {},
+  "etags": {}
+}

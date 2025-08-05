@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>WeddingSed - Login Google</title>
+  <style>
+    body {
+      font-family: sans-serif;
+      text-align: center;
+      padding-top: 100px;
+      background-color: #f7f7f7;
+    }
+
+    button {
+      font-size: 18px;
+      padding: 12px 24px;
+      border: none;
+      border-radius: 8px;
+      background-color: #4285F4;
+      color: white;
+      cursor: pointer;
+    }
+
+    button:hover {
+      background-color: #357AE8;
+    }
+  </style>
+</head>
+<body>
+
+<h1>Selamat Datang di WeddingSed</h1>
+<p>Silakan login dengan Google untuk mengakses fitur upload foto ke Google Drive.</p>
+<button onclick="oauthSignIn()">Login dengan Google</button>
+
+<script>
+  function oauthSignIn() {
+    // Endpoint Google OAuth 2.0
+    const oauth2Endpoint = 'https://accounts.google.com/o/oauth2/v2/auth';
+
+    // Buat <form>
+    const form = document.createElement('form');
+    form.setAttribute('method', 'GET');
+    form.setAttribute('action', oauth2Endpoint);
+
+    // Ganti CLIENT_ID & REDIRECT_URI sesuai project Google Cloud kamu
+    const params = {
+      'client_id': '747934606068-c7qn0l06oce96juvupiadpnp84fi0961.apps.googleusercontent.com', // GANTI jika kamu pakai client ID lain
+      'redirect_uri': window.location.origin, // otomatis pakai domain sekarang (misalnya http://localhost:8000)
+      'response_type': 'token',
+      'scope': 'https://www.googleapis.com/auth/drive.file',
+      'include_granted_scopes': 'true',
+      'state': 'weddingsed_app'
+    };
+
+    // Tambahkan parameter ke form
+    for (let p in params) {
+      const input = document.createElement('input');
+      input.setAttribute('type', 'hidden');
+      input.setAttribute('name', p);
+      input.setAttribute('value', params[p]);
+      form.appendChild(input);
+    }
+
+    // Submit form
+    document.body.appendChild(form);
+    form.submit();
+  }
+
+  // Opsional: Ambil access token dari URL setelah login
+  window.onload = function () {
+    const hashParams = new URLSearchParams(window.location.hash.substring(1));
+    const accessToken = hashParams.get('access_token');
+
+    if (accessToken) {
+      console.log('✅ Access Token:', accessToken);
+      document.body.innerHTML += `<p><strong>Login berhasil!</strong> Token tersedia di console. Silakan lanjut ke upload foto.</p>`;
+    }
+  };
+</script>
+
+</body>
+</html>
